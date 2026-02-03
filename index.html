@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams Cookies - 최고의 수제 쿠키</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="promo-banner">
+            <p>🎉 첫 구매 시 $15 할인! 코드: SWEET15 | 무료배송 $100 이상 구매 시</p>
+        </div>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>SWEET DREAMS</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#main">HOME</a></li>
+                    <li><a href="#new">NEW</a></li>
+                    <li><a href="#best">BESTSELLERS</a></li>
+                    <li><a href="#reviews">REVIEWS</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-user"></i>
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Hero Video -->
+    <section id="main" class="hero-video">
+        <div class="video-container">
+            <video 
+                class="hero-video-element"
+                autoplay 
+                muted 
+                loop 
+                playsinline>
+                <source src="new_cook/cook_video7.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay">
+                <h2 class="hero-title">FRESHLY BAKED HAPPINESS</h2>
+                <p class="hero-subtitle">매일 구운 신선한 수제 쿠키를 경험하세요</p>
+                <button class="cta-button">ORDER NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW Section -->
+    <section id="new" class="new-section">
+        <div class="new-container">
+            <div class="new-header">
+                <h2 class="section-title">THIS MONTH'S NEW</h2>
+            </div>
+            
+            <div class="new-featured-product">
+                <div class="product-image-side">
+                    <div class="image-wrapper">
+                        <img src="confetti-cookie.png" alt="Confetti Cake Cookie" class="product-main-image">
+                    </div>
+                </div>
+                
+                <div class="product-info-side">
+                    <span class="product-badge">THIS WEEK ONLY</span>
+                    <h3 class="product-name-large">Confetti Cake Cookie</h3>
+                    <p class="product-details">
+                        알록달록 스프링클이 팡팡 터지는 달콤한 슈가 쿠키에, 핑크빛 바닐라 크림치즈 프로스팅을 듬뿍 올리고 스프링클을 한 번 더 콕! ✨🍪💗
+                    </p>
+                    <div class="product-price-large">$65</div>
+                    <div class="product-actions">
+                        <button class="btn-primary">ORDER NOW</button>
+                        <button class="btn-secondary">LEARN MORE</button>
+                    </div>
+                    <div class="product-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-clock"></i>
+                            <span>한정 기간</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-star"></i>
+                            <span>프리미엄 재료</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-truck"></i>
+                            <span>전국 배송</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEST Section -->
+    <section id="best" class="best-section">
+        <div class="best-container">
+            <h2 class="section-title">SHOP OUR BESTSELLERS</h2>
+            <p class="section-subtitle">이번 주 가장 인기 있는 쿠키들</p>
+            
+            <div class="product-carousel">
+                <button class="carousel-btn prev" onclick="scrollCarousel(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="product-grid" id="productGrid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200555.jpg" alt="Confetti Cookie">
+                            <span class="product-badge">BESTSELLER</span>
+                        </div>
+                        <h3 class="product-name">Confetti Cookie</h3>
+                        <p class="product-desc">달콤한 바닐라와 버터, 레인보우 스프링클</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200623.jpg" alt="Compost Cookie">
+                            <span class="product-badge">HOT</span>
+                        </div>
+                        <h3 class="product-name">Compost Cookie®</h3>
+                        <p class="product-desc">단짠 조합의 키친 싱크 쿠키</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200641.jpg" alt="Cornflake Chocolate Chip Marshmallow">
+                        </div>
+                        <h3 class="product-name">Cornflake Choc Chip Marshmallow</h3>
+                        <p class="product-desc">바삭한 콘플레이크와 초콜릿 칩</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200700.jpg" alt="Cookie Classics">
+                            <span class="product-badge">NEW</span>
+                        </div>
+                        <h3 class="product-name">Cookie Classics Assorted Tin</h3>
+                        <p class="product-desc">클래식 쿠키 컬렉션</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200724.jpg" alt="Chocolate Chip Cookie">
+                        </div>
+                        <h3 class="product-name">Chocolate Chip 'N Chunk</h3>
+                        <p class="product-desc">부드러운 초콜릿 칩 쿠키</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/2026-02-02 200740.jpg" alt="Triple PB Cookie">
+                        </div>
+                        <h3 class="product-name">Triple PB Cookie</h3>
+                        <p class="product-desc">부드럽고 고소한 땅콩버터 쿠키</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/BirthdayCake_2023_0011.jpg" alt="Oatmeal Cream Cookie">
+                            <span class="product-badge">LIMITED</span>
+                        </div>
+                        <h3 class="product-name">Oatmeal Cream Cookie</h3>
+                        <p class="product-desc">향수를 불러일으키는 오트밀 크림</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/BMBackgroundRemoval_02921_13.jpg" alt="Cookie Faves Tin">
+                        </div>
+                        <h3 class="product-name">The Cookie Faves Tin</h3>
+                        <p class="product-desc">인기 쿠키 3개씩 모음</p>
+                        <div class="product-price">$48</div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/MilkBarPumpkinPie.jpg" alt="Assorted Cookie Tin">
+                        </div>
+                        <h3 class="product-name">Assorted Cookie Tin</h3>
+                        <p class="product-desc">각 쿠키를 두 개씩</p>
+                        <div class="product-price">$28</div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="new_cook/Q12026__0023.jpg" alt="Milk Bar Sampler">
+                        </div>
+                        <h3 class="product-name">The Milk Bar Sampler</h3>
+                        <p class="product-desc">모든 것을 조금씩 맛보세요</p>
+                        <div class="product-price">$60</div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" onclick="scrollCarousel(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="reviews-section">
+        <div class="reviews-container">
+            <h2 class="section-title">CUSTOMER REVIEWS</h2>
+            <p class="section-subtitle">고객들이 직접 남긴 진짜 리뷰</p>
+            
+            <div class="reviews-carousel">
+                <div class="reviews-track" id="reviewsTrack">
+                    <!-- Review Card 1 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_01.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Birthday Cake가 정말 최고예요! 생일 파티가 더 특별해졌어요 🎂"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@milkbar_lover</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 245K
+                                </span>
+                            </div>
+                            <span class="review-date">3일 전</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 2 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_02.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Milk Bar Pie는 중독성이 있어요! 매주 주문합니다 🥧"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@sweetfoodie</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 189K
+                                </span>
+                            </div>
+                            <span class="review-date">1주일 전</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 3 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_03.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Birthday Truffle은 한입에 행복이에요! 완벽한 선물 🎁"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@partyplanner_jane</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 312K
+                                </span>
+                            </div>
+                            <span class="review-date">5일 전</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 4 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_04.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Cookie Faves Tin 쿠키들이 정말 맛있어요! 🍪"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@dessert_king</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 156K
+                                </span>
+                            </div>
+                            <span class="review-date">2일 전</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 5 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_05.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"Red Velvet Cake가 너무 부드러워요! 최고의 디저트 ❤️"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@giftguru_미나</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 203K
+                                </span>
+                            </div>
+                            <span class="review-date">4일 전</span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 6 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="new_cook/tik_06.jpg" alt="Review">
+                            <div class="tiktok-badge">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                        <div class="review-content">
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"초콜릿 케이크 진짜 진해요! 초콜릿 러버 필수템 🍫"</p>
+                            <div class="review-meta">
+                                <span class="review-author">@foodie_explorer</span>
+                                <span class="review-stats">
+                                    <i class="fas fa-eye"></i> 278K
+                                </span>
+                            </div>
+                            <span class="review-date">6일 전</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Banner Section -->
+    <section id="quick-banner" class="quick-banner-section">
+        <div class="banner-container">
+            <h2 class="section-title">GIFTS FOR EVERY OCCASION!</h2>
+            <p class="section-subtitle">특별한 순간을 더 달콤하게</p>
+            
+            <div class="banner-grid">
+                <div class="banner-card">
+                    <div class="banner-image-wrapper">
+                        <img src="birthday-celebration.png" alt="Birthdays" class="banner-image">
+                        <div class="banner-overlay"></div>
+                    </div>
+                    <h3 class="banner-title">BIRTHDAYS</h3>
+                </div>
+
+                <div class="banner-card">
+                    <div class="banner-image-wrapper">
+                        <img src="thankyou-boxes.png" alt="Thank You" class="banner-image">
+                        <div class="banner-overlay"></div>
+                    </div>
+                    <h3 class="banner-title">THANK YOU</h3>
+                </div>
+
+                <div class="banner-card">
+                    <div class="banner-image-wrapper">
+                        <img src="congrats-celebration.png" alt="Congrats" class="banner-image">
+                        <div class="banner-overlay"></div>
+                    </div>
+                    <h3 class="banner-title">CONGRATS</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="why-container">
+            <h2 class="section-title">WHY CHOOSE SWEET DREAMS?</h2>
+            
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>최고의 맛</h3>
+                    <p>프리미엄 재료만 사용한 수제 쿠키로 특별한 맛을 선사합니다</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>정성스러운 포장</h3>
+                    <p>신선함을 유지하는 특별한 포장으로 완벽한 상태로 배송됩니다</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>전국 배송</h3>
+                    <p>급하게 필요하신가요? 당일 배송 서비스를 이용하세요</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Question Section -->
+    <section id="contact" class="question-section">
+        <div class="question-container">
+            <h2 class="section-title"><i class="fas fa-cookie-bite"></i> 문의하기</h2>
+            <p class="section-subtitle">궁금한 점이 있으신가요? 언제든 연락주세요!</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">이름 *</label>
+                    <input type="text" id="name" name="name" required placeholder="이름을 입력하세요">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">이메일 *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">문의내용 *</label>
+                    <textarea id="message" name="message" required placeholder="문의 내용을 입력하세요" rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>보내는 채널 *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="channel" value="email" id="channelEmail">
+                            <span>이메일</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="channel" value="teams" id="channelTeams">
+                            <span>Teams</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    <span class="button-text">문의하기</span>
+                    <span class="button-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> 전송 중...
+                    </span>
+                </button>
+
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>SWEET DREAMS</h3>
+                <p>매일 구운 신선한 수제 쿠키를 전국으로 배송합니다.</p>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Learn</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Bestsellers</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Corporate Gifts</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sweet Dreams Cookies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
